@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mad libs</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="mad.css/mad.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row text-center py-5">
+                <div class="col-sm-6 offset-sm-3">
+                    <h1>The chase</h1>
+                    <h2>mad libs</h2>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">HOME</a> </li>
+            <li><a href="#instructions">instructions</a></li>
+            <li><a href="#form">form</a></li>
+            <li><a href="#output">output</a></li>
+            <li><a href="#reflection">reflection</a></li>
+
+        </ul>
+    </nav>
+
+    <section id="instructions" class="bg-gray">
+        <div class="row text-center py-5">
+            <div class="col-sm-8 mx-auto">
+                <!----------------- instructions for mad libs --------------------------->
+                <h3>To chase a funny story fillout the promts below then hit submit to see your mad libs!!!!! </h3>
+            </div>
+        </div>
+    </section>
+    <section id="form" class="bg-gray">
+        <div class="row text-center py-5">
+            <div class="col-sm-3 offset-sm-3">
+                <!----------------- input for mad libs --------------------------->
+                <form>
+                    <label for="animal1" class="form-label">animal 1:</label>
+                    <input class="form-control" type="text" id="animal1" name="animal1" placeholder="Ex. dog, cat">
+
+                    <label for="name" class="form-label">name:</label>
+                    <input class="form-control" type="text" id="name" name="name" placeholder="Ex. fluffy">
+
+                    <p>select the gender for your animal</p>
+                    <input type="radio" id="he" name="gender" value="he">
+                    <label for="he">he</label>
+
+                    <input type="radio" id="she" name="gender" value="she">
+                    <label for="she">she</label>
+                    <p></p>
+
+                    <label for="adjective1" class="form-label">adjective1:</label>
+                    <input class="form-control" type="text" id="adjective1" name="adjective1" placeholder="Ex. happy">
+
+                    <label for="adjective2" class="form-label">adjective2:</label>
+                    <input class="form-control" type="text" id="adjective2" name="adjective2" placeholder="Ex. loving">
+
+                    <label for="adjective3" class="form-label">adjective3:</label>
+                    <input class="form-control" type="text" id="adjective3" name="adjective3"
+                        placeholder="Ex. energetic">
+
+                    <label for="verb1" class="form-label">verb1:</label>
+                    <input class="form-control" type="text" id="verb1" name="verb1" placeholder="Ex. prancing">
+
+                    <label for="verb2" class="form-label">verb2:</label>
+                    <input class="form-control" type="text" id="verb2" name="verb2" placeholder="Ex. frolicking">
+
+
+                    <label for="item" class="form-label">item:</label>
+                    <input class="form-control" type="text" id="item" name="item" placeholder="Ex. stick">
+
+                    <label for="verb3" class="form-label">verb3:</label>
+                    <input class="form-control" type="text" id="verb3" name="verb3" placeholder="Ex. chasseing">
+
+                    <label for="verb4" class="form-label">verb4:</label>
+                    <input class="form-control" type="text" id="verb4" name="verb4" placeholder="Ex. runs">
+
+                    <label for="location" class="form-label">location:</label>
+                    <input class="form-control" type="text" id="location" name="location" placeholder="Ex. field">
+                </form>
+
+            </div>
+
+            <div class="col-sm-3 mx-4S">
+                <form>
+
+                    <p>select the descriptive gender for your animal</p>
+                    <input type="radio" id="his" name="gender" value="his">
+                    <label for="his">his</label>
+
+                    <input type="radio" id="her" name="gender" value="her">
+                    <label for="her">her</label>
+                    <p></p>
+
+
+
+                    <label for="animal2" class="form-label">animal2:</label>
+                    <input class="form-control" type="text" id="animal2" name="animal2" placeholder="Ex. rabbit">
+
+                    <label for="noun" class="form-label">noun:</label>
+                    <input class="form-control" type="text" id="noun" name="noun" placeholder="Ex. laser">
+
+                    <label for="verb5" class="form-label">verb5:</label>
+                    <input class="form-control" type="text" id="verb5" name="verb5" placeholder="Ex. jets">
+
+                    <label for="verb6" class="form-label">verb6:</label>
+                    <input class="form-control" type="text" id="verb6" name="verb6" placeholder="Ex. chase">
+
+                    <label for="verb7" class="form-label">verb7:</label>
+                    <input class="form-control" type="text" id="verb7" name="verb7" placeholder="Ex. chase">
+
+                    <label for="verb8" class="form-label">verb8:</label>
+                    <input class="form-control" type="text" id="verb8" name="verb8" placeholder="Ex. runs">
+
+                    <label for="verb9" class="form-label">verb9:</label>
+                    <input class="form-control" type="text" id="verb9" name="verb9" placeholder="Ex. roars">
+
+                    <label for="verb10" class="form-label">verb10:</label>
+                    <input class="form-control" type="text" id="verb10" name="verb10" placeholder="Ex. runs">
+
+                    <label for="verb11" class="form-label">verb11:</label>
+                    <input class="form-control" type="text" id="verb11" name="verb11" placeholder="Ex. flow">
+
+                    <label for="verb12" class="form-label">verb12:</label>
+                    <input class="form-control" type="text" id="verb12" name="verb12" placeholder="Ex. dripping">
+
+                    <label for="verb13" class="form-label">verb13:</label>
+                    <input class="form-control" type="text" id="verb13" name="verb13" placeholder="Ex. watering">
+                </form>
+
+            </div>
+            <div class="row text-center py-5">
+                <form>
+
+                    <p>select the ending for your story</p>
+                    <input type="radio" id="dream" name="dream" value="dream">
+                    <label for="dream">dream</label>
+
+                    <input type="radio" id="real" name="real" value="real">
+                    <label for="real">real</label>
+                    <p></p>
+                </form>
+            </div>
+
+            <form>
+                <div class="d-grid my-5">
+                    <button type="submit" class="btn btn-info">submit</button>
+                </div>
+            </form>
+
+        </div>
+    </section>
+
+    <section id="output" class="bg-gray">
+        <div class="row text-center py-5">
+            <div class="col-sm-8 mx-auto">
+                <!----------------- output for mad libs --------------------------->
+                <h2>Your output will apear hear!!</h2>
+            </div>
+        </div>
+    </section>
+
+    <section id="reflection" class="bg-gray">
+        <div class="row text-center py-5">
+            <div class="col-sm-8 mx-auto">
+                <!----------------- output for mad libs --------------------------->
+                <h2>Course reflection</h2>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="bg-gray">
+        <div class="container-fluid">
+            <div class="row">
+
+                <div class="col-sm-6 offset-sm-9">
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-twitter"></i>
+                    <i class="bi bi-messenger"></i>
+                </div>
+
+            </div>
+        </div>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&family=Henny+Penny&display=swap');
+
+.henny-penny-regular,
+h1,
+h2 {
+    font-family: "Henny Penny", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.fontdiner-swanky-regular,
+body {
+    font-family: "Fontdiner Swanky", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+header {
+    background-image: url(../images/Screenshot\ 2026-12-05\ 155651.png);
+    background-position: center center;
+    color: aliceblue;
+}
+
+body {
+    background-image: url(../images/petpatern.png);
+    color: rgb(0, 0, 0);
+}
+
+.bg-dark {
+    background-color: #46b8ff;
+}
+
+.bg-gray {
+    background-color: rgb(255, 164, 218);
+}
+
+section {
+    max-width: 960px;
+    margin: auto;
+    padding: 20px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    -webkit-box-shadow: 4px 9px 15px 7px rgba(0, 0, 0, 0.69);
+    box-shadow: 4px 9px 15px 7px rgba(0, 0, 0, 0.69);
+    overflow: hidden;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #26c8ec;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px 50px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #0004fd;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+}
